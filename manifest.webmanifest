@@ -1,0 +1,10 @@
+{
+  "name": "Marian's Cake - Organizador",
+  "short_name": "Marian's Cake",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fffafc",
+  "theme_color": "#f5c4d5",
+  "description": "Organizador de pedidos, catálogo y entregas de Marian's Cake"
+}

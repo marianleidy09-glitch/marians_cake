@@ -1,0 +1,25 @@
+MARIAN'S CAKE — APLICACIÓN WEB INSTALABLE
+
+Incluye:
+- Inicio con resumen de pedidos y próximas entregas.
+- Registro, edición y eliminación de pedidos.
+- Cálculo automático del saldo pendiente.
+- Catálogo con fotos, precios y categorías.
+- Calendario mensual de entregas.
+- Agenda de clientes.
+- Copia de seguridad e importación de datos.
+
+IMPORTANTE:
+Esta carpeta contiene el proyecto de una aplicación web progresiva (PWA), no un APK de Android.
+Para instalarla como aplicación desde Chrome en Android, los archivos deben publicarse primero en una dirección HTTPS.
+Una vez publicada, abre esa dirección con Chrome y elige "Instalar aplicación" o "Añadir a pantalla de inicio".
+Después de la primera carga, la app puede abrirse sin conexión; los datos se guardan localmente en ese navegador/teléfono.
+No borres los datos del navegador sin antes descargar una copia de seguridad.
+Las fotos grandes ocupan espacio en el teléfono.
+
+Archivos:
+- index.html: aplicación.
+- manifest.webmanifest: datos de instalación.
+- sw.js: funcionamiento sin conexión y caché.
+
+No compartas el enlace público si guardas información privada de clientes.
